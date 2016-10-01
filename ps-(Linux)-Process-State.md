@@ -53,4 +53,11 @@ During forensic analysis, I often get a list of all the running processes by run
 
 `ps -ejH` just uses indentation to show relations.
 ***
+
+An example of usage in my experience is finding what process started some malware on a machine. To get all the processes I used `ps aux`. One of the tipping points to find the file causing the trouble was using the command `ps -eF`.  This shows the file that was called to start the process. Then, I was able to use a process tree to track down that it was called by init 1.  
+
+
 ##Resources and more information:
+[The Official Man Page](https://linux.die.net/man/1/ps).
+
+[Some Practical Examples](http://www.thegeekstuff.com/2011/04/ps-command-examples).
