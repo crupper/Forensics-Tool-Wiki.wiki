@@ -10,7 +10,9 @@ ps is a command that reports information on processes. Without any options, it w
 ##My Thoughts and Uses
 During forensic analysis, I often get a list of all the running processes by running `ps -aux`.  This will return the UID, PID, time the process started, the command, and more. Other commands with ps that I often use are displaying process trees.  To do this there are a few different commands I use.
 
+***
 `pstree` is the most visual of the bunch
+
 
     Linux@Linux:~$ pstree
     systemd─┬─ModemManager─┬─{gdbus}
@@ -41,9 +43,14 @@ During forensic analysis, I often get a list of all the running processes by run
             │                 └─{timer}
             ├─iio-sensor-prox─┬─{gdbus}
             │                 └─{gmain}
+***
+
 
 
 
 `ps axjf` looks more similar to ps -aux, but with lines connecting the children processes to the parents.
+***
 
 `ps -ejH` just uses indentation to show relations.
+***
+##Resources and more information:
