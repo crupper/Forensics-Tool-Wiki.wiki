@@ -71,4 +71,5 @@ Here is an example output from `lsof -n`:
 
 ##Resources and more information:
 [A great writeup on lsof and advanced usage](https://danielmiessler.com/study/lsof/)
+
 [The man page itself](https://linux.die.net/man/8/lsof)
