@@ -12,7 +12,7 @@
 
 ##My Thoughts and Uses
 My forensics book touts lsof as the single most powerful tool in a Unix Live Response Toolkit.  I believe it.  There are so many command-line options that can be applied to it. Here are some of my favorite:
-`-n`  - This lists the raw IP addresses
+`-n`  - This lists the raw IP addresses (Look at the last line of the example output for an example)
 
 Without options given, lsof lists all open files belonging to all active processes.
 
