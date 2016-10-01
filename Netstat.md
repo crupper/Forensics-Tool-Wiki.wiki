@@ -27,9 +27,13 @@ In forensic analysis, I will often run these as two commands.
 
     netstat -rn
 
-The first will display the collection of all the network connections, their ports, and PIDs.
+The first will display the collection of all the network connections, their ports, and PIDs. The second will display the routing table.
 
-The second will display the routing table.
 
 
 ##Resources and more information:
+[The Microsoft Documentation of netstat](https://technet.microsoft.com/en-us/library/bb490947.aspx).
+
+[The Linux Man Page](https://linux.die.net/man/8/netstat).
+
+[Examples of other use cases for netstat](https://openmaniak.com/netstat.php).
