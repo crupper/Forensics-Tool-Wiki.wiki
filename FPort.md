@@ -40,5 +40,8 @@ In my own personal use, I used FPort to find out where the executable was that l
 
 Overall, FPort provides a very useful function.  I would recommend it to anyone performing a forensic analysis on a machine running Windows NT, 2000, or XP.
 
+##Resources and more information:
+[An interesting SANS whitepaper on FPort](https://www.sans.org/reading-room/whitepapers/sysadmin/fport-windows-nt-map-applications-open-ports-983)
+[A wikipedia article on FPort (warning: it is only in Portuguese)](https://pt.wikipedia.org/wiki/FPort)
 
 
