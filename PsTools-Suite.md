@@ -5,7 +5,7 @@
 
 
 ##Description
-PsTools provide a collection of various executables.
+PsTools provide a collection of various executables.  They are very valuable for System Administrators and Forensic Investigators.  Below is a list of the tools included in the suite:
 * PsExec
 * PsFile
 * PsGetSid
