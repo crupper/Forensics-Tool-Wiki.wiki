@@ -25,3 +25,10 @@ To Send data:
     nc [host] [port]
 
 Netcat is the poor man's FTP.  It is a remarkable tool that is very useful for forensics.
+
+
+##Resources and more information:
+
+[Here is a 30-page paper on installing and operating netcat](http://scitechconnect.elsevier.com/wp-content/uploads/2013/09/Introduction-to-Netcat.pdf).
+
+[A useful tutorial](http://www.binarytides.com/netcat-tutorial-for-beginners/).
