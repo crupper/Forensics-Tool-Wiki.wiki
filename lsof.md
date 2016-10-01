@@ -13,8 +13,12 @@
 ##My Thoughts and Uses
 My forensics book touts lsof as the single most powerful tool in a Unix Live Response Toolkit.  I believe it.  There are so many command-line options that can be applied to it. Here are some of my favorite:
 `-n`  - This lists the raw IP addresses (Look at the last line of the example output for an example)
+`-iTCP` - This will show only the TCP connections (can use UDP as well)
+`-i :[port number]` - This is especially useful for seeing only the networking based on a given port
+`-i@[host_ip]` - Narrow down to one IP
+`-c [command or process name]` - This will show certain command or processes
 
-Without options given, lsof lists all open files belonging to all active processes.
+From this, we can see that lsof is a goldmine of information. Even without options, one can learn alot. It will just list all open files belonging to all active processes.
 
 Here is an example output from `lsof -n`:
 
