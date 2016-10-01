@@ -8,6 +8,18 @@ For Linux, nc is the default application.  However, here is a [source](https://s
 
 
 ##Description
+From the [source](http://nc110.sourceforge.net/): 
+> Netcat is a simple Unix utility which reads and writes data across network connections, using TCP or UDP protocol... In the simplest usage, "nc host port" creates a TCP connection to the given port on the given target host.
 
+####The syntax for netcat is very simple: 
+To Listen:
+
+    nc -l -p [port]
+
+To Send data:
+
+    nc [host] [port]
+
+Netcat is the poor man's FTP.  It is a remarkable tool that is very useful for forensics.
 
 ##My Thoughts and Uses
