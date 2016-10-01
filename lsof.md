@@ -67,3 +67,8 @@ Here is an example output from `lsof -n`:
     FreeBSD 7.[012] and 8.0 for AMD64-based systems
     Linux 2.1.72 and above for x86-based systems
     Solaris 9 and 10
+
+
+##Resources and more information:
+[A great writeup on lsof and advanced usage](https://danielmiessler.com/study/lsof/)
+[The man page itself](https://linux.die.net/man/8/lsof)
