@@ -11,3 +11,39 @@ ps is a command that reports information on processes. Without any options, it w
 During forensic analysis, I often get a list of all the running processes by running `ps -aux`.  This will return the UID, PID, time the process started, the command, and more. Other commands with ps that I often use are displaying process trees.  To do this there are a few different commands I use.
 
 `pstree` is the most visual of the bunch
+
+    Linux@Linux:~$ pstree
+    systemd─┬─ModemManager─┬─{gdbus}
+            │              └─{gmain}
+            ├─NetworkManager─┬─{gdbus}
+            │                ├─{gmain}
+            │                └─{pool}
+            ├─accounts-daemon─┬─{gdbus}
+            │                 └─{gmain}
+            ├─acpid
+            ├─agetty
+            ├─auditd───{auditd}
+            ├─avahi-daemon───avahi-daemon
+            ├─bluetoothd
+            ├─colord─┬─{gdbus}
+            │        └─{gmain}
+            ├─cron
+            ├─cups-browsed─┬─{gdbus}
+            │              └─{gmain}
+            ├─dbus-daemon
+            ├─freshclam
+            ├─fwupd─┬─3*[{GUsbEventThread}]
+            │       ├─{fwupd}
+            │       ├─{gdbus}
+            │       └─{gmain}
+            ├─gnome-keyring-d─┬─{gdbus}
+            │                 ├─{gmain}
+            │                 └─{timer}
+            ├─iio-sensor-prox─┬─{gdbus}
+            │                 └─{gmain}
+
+
+
+`ps axjf` looks more similar to ps -aux, but with lines connecting the children processes to the parents.
+
+`ps -ejH` just uses indentation to show relations.
