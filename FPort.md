@@ -38,4 +38,7 @@ In my own personal use, I used FPort to find out where the executable was that l
     1524  srss           ->  4500  UDP   C:\Windows\system32\srss.exe  
 
 
+Overall, FPort provides a very useful function.  I would recommend it to anyone performing a forensic analysis on a machine running Windows NT, 2000, or XP.
+
+
 
