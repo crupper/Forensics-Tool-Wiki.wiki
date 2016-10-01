@@ -21,5 +21,15 @@ Netstat is among the command that I run first on a system during a forensic anal
 
 `-n` - will show the numerical addresses
 
+In forensic analysis, I will often run these as two commands.
+
+    netstat -anp
+
+    netstat -rn
+
+The first will display the collection of all the network connections, their ports, and PIDs.
+
+The second will display the routing table.
+
 
 ##Resources and more information:
