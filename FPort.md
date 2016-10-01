@@ -18,5 +18,24 @@ To run FPort, one can simply type `fport` if it has been mapped as a path variab
 
     fport.exe
 
-In my own personal use, I used FPort to find out where the executable was that launched the srss process.
+In my own personal use, I used FPort to find out where the executable was that launched the srss process. An exampleof the output is as follows:
+
+    FPort v2.0 - TCP/IP Process to Port Mapper
+    Copyright 2000 by Foundstone, Inc.
+    http://www.foundstone.com
+
+    Pid   Process            Port  Proto Path                          
+    720                  ->  135   TCP                                 
+    4     System         ->  139   TCP                                 
+    4     System         ->  445   TCP                                 
+    1524  srss           ->  1337  TCP   C:\Windows\system32\srss.exe  
+
+    0     System         ->  123   UDP                                 
+    0     System         ->  137   UDP                                 
+    0     System         ->  138   UDP                                 
+    720                  ->  445   UDP                                 
+    4     System         ->  500   UDP                                 
+    1524  srss           ->  4500  UDP   C:\Windows\system32\srss.exe  
+
+
 
