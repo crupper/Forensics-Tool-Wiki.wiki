@@ -1,14 +1,20 @@
 #lsof
 
 
-#####Source:
+#####Source: lsof is standard on *almost all Unix systems, but if one seeks the source code, [here it be:](https://github.com/joneschrisg/android-system-core/blob/master/toolbox/lsof.c)
+
+
+
 
 
 ##Description
-
+"List open Files" This unix tool reports shows all the open files on the system and which process opened them.  This is a special tool in forensics due to the amount of information you can receive from it.  It could show port redirections, sniffers, eggdrop IRC bots, or even some backdoors.
 
 ##My Thoughts and Uses
+My forensics book touts lsof as the single most powerful tool in a Unix Live Response Toolkit.  I believe it.  There are so many command-line options that can be applied to it. Here are some of my favorite:
+`-n`  - This lists the raw IP addresses
 
+Without options given, lsof lists all open files belonging to all active processes.
 
 Here is an example output from `lsof -n`:
 
@@ -39,4 +45,16 @@ Here is an example output from `lsof -n`:
     netns       11       root  rtd       DIR        8,1     4096          2 /
     netns       11       root  txt   unknown                                /proc/11/exe
     sync_supe   12       root  cwd       DIR        8,1     4096          2 /
+    python     873       root   3u      IPv4       9836      0t0        TCP 192.168.185.150:58349->192.168.241.3:56603 (ESTABLISHED)
     
+
+
+
+*By almost I mean these Unix dialects:
+
+    AIX 5.3
+    Apple Darwin 9 (Mac OS X 10.5)
+    FreeBSD 4.9 for x86-based systems
+    FreeBSD 7.[012] and 8.0 for AMD64-based systems
+    Linux 2.1.72 and above for x86-based systems
+    Solaris 9 and 10
