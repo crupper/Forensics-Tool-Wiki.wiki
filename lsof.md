@@ -7,10 +7,10 @@
 
 
 
-##Description
+##Description###
 "List open Files" This unix tool reports shows all the open files on the system and which process opened them.  This is a special tool in forensics due to the amount of information you can receive from it.  It could show port redirections, sniffers, eggdrop IRC bots, or even some backdoors.
 
-##My Thoughts and Uses
+##My Thoughts and Uses##
 My forensics book touts lsof as the single most powerful tool in a Unix Live Response Toolkit.  I believe it.  There are so many command-line options that can be applied to it. Here are some of my favorite:
 
 `-n`  - This lists the raw IP addresses (Look at the last line of the example output for an example)
@@ -69,7 +69,7 @@ Here is an example output from `lsof -n`:
     Solaris 9 and 10
 
 
-##Resources and more information:
+##Resources and more information:##
 [A great writeup on lsof and advanced usage](https://danielmiessler.com/study/lsof/)
 
 [The man page itself](https://linux.die.net/man/8/lsof)
